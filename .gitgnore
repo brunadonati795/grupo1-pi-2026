@@ -1,0 +1,8 @@
+# Firebase secret key
+serviceAccountKey.json
+
+# Node
+node_modules/
+
+# Env
+.env
