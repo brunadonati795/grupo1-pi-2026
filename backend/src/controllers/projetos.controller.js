@@ -1,3 +1,21 @@
+import * as ProjetoModel from "../models/projetos.models.js";
+
+export const criarProjeto = async (req,res) => {
+  try {
+    const novoProjeto = req.body;
+
+    const id = await ProjetoModel.createProjeto(novoProjeto);
+
+    res.status(201).json({
+      message: "projeto criado com sucesso",
+      id
+    });
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ error: "Erro ao criar projeto" });
+  }
+}
+
 export const listarProjetos = (req, res) => {
   const projetos = [
     {
