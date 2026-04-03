@@ -1,5 +1,5 @@
 # Firebase secret key
-backend/serviceAccountKey.json
+**/serviceAccountKey.json
 
 # Node
 node_modules/
